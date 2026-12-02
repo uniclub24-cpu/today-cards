@@ -67,6 +67,10 @@ def main():
                          "views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0) or 0),
                          "comments": int(st.get("commentCount", 0) or 0), "queries": found[v["id"]]})
     vids.sort(key=lambda v: -v["views"])
+    for v in vids:
+        p = f"{OUT}/thumbs/yt_{v['id']}.jpg"
+        if os.path.exists(p) or dl(f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", p):
+            v["thumb"] = p
     for v in vids[:40]:
         c = get("commentThreads", part="snippet", videoId=v["id"], order="relevance", maxResults=4, textFormat="plainText")
         v["top_comments"] = [x["snippet"]["topLevelComment"]["snippet"]["textDisplay"][:200] for x in c.get("items", [])]
@@ -94,6 +98,12 @@ def main():
                 if os.path.exists(p) or dl(o["thumbnail_url"], p):
                     item["thumb"] = p
             tiktok.append(item)
+    ip = f"{OUT}/thumb_urls.txt"
+    if os.path.exists(ip):
+        for line in open(ip, encoding="utf-8"):
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) == 2 and parts[1].startswith("http"):
+                dl(parts[1], f"{OUT}/thumbs/{parts[0]}.jpg")
     path = f"{OUT}/shorts_{datetime.datetime.utcnow():%Y%m%d}.json"
     json.dump({"fetched_utc": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M"), "region": "미시시피강 동쪽",
                "youtube": vids, "tiktok": tiktok}, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

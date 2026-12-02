@@ -24,6 +24,10 @@ TOPICS = [
     "bb.q chicken review",
     "Bonchon review",
     "Pelicana chicken review",
+    "Koreatown NYC food",
+    "Korean restaurant NYC review",
+    "NYC fried chicken shorts",
+    "Queens Flushing Korean fried chicken",
 ]
 
 

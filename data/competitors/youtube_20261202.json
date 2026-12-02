@@ -1,0 +1,2268 @@
+{
+ "fetched_utc": "2026-12-02 03:50",
+ "brands": [
+  {
+   "brand": "bb.q Chicken",
+   "found": true,
+   "matched_title": "BBQ Pit Boys",
+   "channel_id": "UCjrL1ugI6xGqQ7VEyV6aRAg",
+   "country": "US",
+   "subscribers": 2230000,
+   "total_views": 111532503,
+   "video_count": 1127,
+   "recent_videos": [
+    {
+     "id": "XUe1bpyqDB8",
+     "url": "https://youtu.be/XUe1bpyqDB8",
+     "title": "Flamin' Hot Pig Shots | Bacon Wrapped Kielbasa Shots on the Smoker",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-29",
+     "duration": "PT12M24S",
+     "views": 48421,
+     "likes": 641,
+     "comments": 20,
+     "top_comments": [
+      {
+       "text": "\"Umm,Umm Guys😋\". You did the right thing when you made Cheshire Cat the head chef today, and he nailed it. (You gentlemen are by far, the best barbecuers to ever grace the planet).👍👌🙏",
+       "likes": 3
+      },
+      {
+       "text": "With kielbasa, you and bacon, you can't go wrong. Those pig shots look guuuuud! Cheers! 👍👍✌️",
+       "likes": 1
+      },
+      {
+       "text": "That looks amazing. Thank you for saying \"kiełbasa\" not \"kiełbasa sausage\" with means \"sausage sausage\" :D Greetings from Poland!",
+       "likes": 0
+      },
+      {
+       "text": "Kielbasa z bekonikiem! Delish! Greetings from Poland gents!",
+       "likes": 2
+      },
+      {
+       "text": "Never heard about pickled kielbasa in here.",
+       "likes": 0
+      },
+      {
+       "text": "Thank you guys, I have never had a pickled kielbasa, sounds good. Those are some fine looking bites!",
+       "likes": 0
+      }
+     ]
+    },
+    {
+     "id": "d-Uqz2br3TM",
+     "url": "https://youtu.be/d-Uqz2br3TM",
+     "title": "Thanksgiving leftovers? Stuffing waffles sounds GUUUD!",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-27",
+     "duration": "PT1M10S",
+     "views": 4533,
+     "likes": 203,
+     "comments": 4
+    },
+    {
+     "id": "FvpaYUKJO2A",
+     "url": "https://youtu.be/FvpaYUKJO2A",
+     "title": "Stuffing Waffle Turkey Stack | The Ultimate Thanksgiving Leftovers",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-25",
+     "duration": "PT13M14S",
+     "views": 28254,
+     "likes": 439,
+     "comments": 31
+    },
+    {
+     "id": "3Gd63x4o2yY",
+     "url": "https://youtu.be/3Gd63x4o2yY",
+     "title": "Smoked Apple Pie Empanadas",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-19",
+     "duration": "PT9M37S",
+     "views": 29558,
+     "likes": 520,
+     "comments": 23
+    },
+    {
+     "id": "k8KrhsjNsJE",
+     "url": "https://youtu.be/k8KrhsjNsJE",
+     "title": "200 chickens. 200 racks of ribs. 100 pork butts. 200 lbs of brisket. One weekend at the National BBQ",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-18",
+     "duration": "PT36S",
+     "views": 42600,
+     "likes": 286,
+     "comments": 7
+    },
+    {
+     "id": "VubL996MfkA",
+     "url": "https://youtu.be/VubL996MfkA",
+     "title": "That Scorpion Pepper! GUUUD Stuff!!",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-17",
+     "duration": "PT40S",
+     "views": 5176,
+     "likes": 164,
+     "comments": 6
+    },
+    {
+     "id": "KEEDBrRLNe0",
+     "url": "https://youtu.be/KEEDBrRLNe0",
+     "title": "Which part of a boil do you reach for first? Redneck Riviera Chapter treats the pit boys to a low co",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-17",
+     "duration": "PT51S",
+     "views": 12450,
+     "likes": 179,
+     "comments": 6
+    },
+    {
+     "id": "RQwU2q9w6f8",
+     "url": "https://youtu.be/RQwU2q9w6f8",
+     "title": "How to Cold Smoke Cheese (All Smoke, No Heat)",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-15",
+     "duration": "PT8M3S",
+     "views": 36777,
+     "likes": 586,
+     "comments": 29
+    },
+    {
+     "id": "7NzNGbZknbE",
+     "url": "https://youtu.be/7NzNGbZknbE",
+     "title": "Burger Au Poivre: The Crusted Pepper Burger",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-10",
+     "duration": "PT11M40S",
+     "views": 96253,
+     "likes": 1364,
+     "comments": 84,
+     "top_comments": [
+      {
+       "text": "Beef and black pepper just belong together.",
+       "likes": 3
+      },
+      {
+       "text": "Almost didn't recognize slasher without his shades😂🎉🎉🎉🎉🎉😂😂😂😂😂❤❤❤",
+       "likes": 2
+      },
+      {
+       "text": "Years it took the algorithm to get full circle. What happened to the signature narration?",
+       "likes": 4
+      },
+      {
+       "text": "Im grilling a ribeye steak today 😋 \nThis afternoon at 4 o'clock before the sun goes down.  Grilled hash brown potatoes and boiled some broccoli 🥦 😋",
+       "likes": 9
+      },
+      {
+       "text": "Man, You Guy's Know How To Live, Wish I Was There, That Looks Really Good!",
+       "likes": 2
+      },
+      {
+       "text": "Song: it’s chicken time\nVideo: burgers \nMe: drooling and starving wishing I was a bbq pit boy",
+       "likes": 0
+      }
+     ]
+    },
+    {
+     "id": "Is2OiKZaF1s",
+     "url": "https://youtu.be/Is2OiKZaF1s",
+     "title": "Kielbasa STUFFED Chicken Legs 🔥",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-09",
+     "duration": "PT1M17S",
+     "views": 7961,
+     "likes": 320,
+     "comments": 9
+    },
+    {
+     "id": "dgxaK2_oERY",
+     "url": "https://youtu.be/dgxaK2_oERY",
+     "title": "Live Fire Picanha at the Mother Pit",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-08",
+     "duration": "PT8M17S",
+     "views": 30880,
+     "likes": 705,
+     "comments": 39
+    },
+    {
+     "id": "LGSENsVVqJs",
+     "url": "https://youtu.be/LGSENsVVqJs",
+     "title": "Cranberry Whiskey Rotisserie Turkey 🦃🔥 #turkey #thanksgiving",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-11-07",
+     "duration": "PT1M7S",
+     "views": 17082,
+     "likes": 621,
+     "comments": 14
+    },
+    {
+     "id": "O-MIIFxoTWU",
+     "url": "https://youtu.be/O-MIIFxoTWU",
+     "title": "This Is a Saturday at the Mother Pit",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-10-27",
+     "duration": "PT39S",
+     "views": 9796,
+     "likes": 309,
+     "comments": 5
+    },
+    {
+     "id": "nIqvOHIAyLY",
+     "url": "https://youtu.be/nIqvOHIAyLY",
+     "title": "The 7 Unwritten Rules of the Pit",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-10-23",
+     "duration": "PT50S",
+     "views": 9195,
+     "likes": 268,
+     "comments": 3
+    },
+    {
+     "id": "Y2wbYZHIrlA",
+     "url": "https://youtu.be/Y2wbYZHIrlA",
+     "title": "❓ The brisket? short ribs? steak? which is yours?",
+     "channel": "BBQ Pit Boys",
+     "published": "2026-10-20",
+     "duration": "PT38S",
+     "views": 11091,
+     "likes": 208,
+     "comments": 3
+    }
+   ]
+  },
+  {
+   "brand": "Bonchon",
+   "found": true,
+   "matched_title": "Bonchon Chicken Philippines",
+   "channel_id": "UCG-_dHvOCUfF87Oria8M_-A",
+   "country": "PH",
+   "subscribers": 2400,
+   "total_views": 19707759,
+   "video_count": 43,
+   "recent_videos": [
+    {
+     "id": "fsRO2FbVzKc",
+     "url": "https://youtu.be/fsRO2FbVzKc",
+     "title": "Bonchon EAT7. 1 Craving, 7 Ways To Chikin!",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2026-09-10",
+     "duration": "PT36S",
+     "views": 2271735,
+     "likes": 1101,
+     "comments": 135,
+     "top_comments": [
+      {
+       "text": "Hala Xonara endorsers ng Bonchon Chicken Ph ❤",
+       "likes": 28
+      },
+      {
+       "text": "Ayieeeee ang aming babies may endorsement na, at nagamit pa yung Tabi. Thank you, Ninang Bonchon! Maka-order nga 🤭",
+       "likes": 25
+      },
+      {
+       "text": "Ang aming mga Chimuy sa favrorite CHIKIN house!",
+       "likes": 11
+      },
+      {
+       "text": "ay grabeee namen yern. pabili nga chickern sa bonchorn!!!",
+       "likes": 13
+      },
+      {
+       "text": "nagutom tuloy ako . clap clap clap",
+       "likes": 14
+      },
+      {
+       "text": "Thanks, now I’m craving bonchon",
+       "likes": 12
+      }
+     ]
+    },
+    {
+     "id": "MsnRQ6KAiFw",
+     "url": "https://youtu.be/MsnRQ6KAiFw",
+     "title": "Snow Much To Love At Bonchon ❄️",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2026-04-07",
+     "duration": "PT16S",
+     "views": 6913329,
+     "likes": 12,
+     "comments": 3,
+     "top_comments": [
+      {
+       "text": "Snow cheeeeeeesssseeee",
+       "likes": 0
+      },
+      {
+       "text": "Welcome back! \n2026!",
+       "likes": 0
+      }
+     ]
+    },
+    {
+     "id": "xeI9HGQR7oE",
+     "url": "https://youtu.be/xeI9HGQR7oE",
+     "title": "Bonchon K-Heritage",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-12-09",
+     "duration": "PT1M3S",
+     "views": 752,
+     "likes": 8,
+     "comments": 0
+    },
+    {
+     "id": "IRElN-tAyZw",
+     "url": "https://youtu.be/IRElN-tAyZw",
+     "title": "Meet the Man Who Made Bonchon a Global Flavor Sensation",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-11-06",
+     "duration": "PT5M6S",
+     "views": 938,
+     "likes": 17,
+     "comments": 2
+    },
+    {
+     "id": "DRTSyYBsXfk",
+     "url": "https://youtu.be/DRTSyYBsXfk",
+     "title": "Experience the Ultimate Upgrade | Bonchon Sizzling Bibimbowl",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-06",
+     "duration": "PT18S",
+     "views": 14993,
+     "likes": 70,
+     "comments": 2
+    },
+    {
+     "id": "gGqPdEHL1Hw",
+     "url": "https://youtu.be/gGqPdEHL1Hw",
+     "title": "What’s Your Go-To KoYo? | Bonchon Koyo",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT12S",
+     "views": 651,
+     "likes": 11,
+     "comments": 0
+    },
+    {
+     "id": "NM6Tq0yH05I",
+     "url": "https://youtu.be/NM6Tq0yH05I",
+     "title": "Indulge in the Irresistible Crunch! | Bonchon Korean Fried Chicken",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT15S",
+     "views": 35378,
+     "likes": 245,
+     "comments": 2
+    },
+    {
+     "id": "zUePYMs9bxQ",
+     "url": "https://youtu.be/zUePYMs9bxQ",
+     "title": "Korean Beefy Goodness in a Bowl | Bonchon Beef Bowls",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT17S",
+     "views": 17220,
+     "likes": 396,
+     "comments": 0
+    },
+    {
+     "id": "bQ3yR7FVBMY",
+     "url": "https://youtu.be/bQ3yR7FVBMY",
+     "title": "Calling All Seafood Lovers! | Bonchon Seafood Bowls",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT13S",
+     "views": 8537,
+     "likes": 163,
+     "comments": 0
+    },
+    {
+     "id": "xZbfrWPg7-8",
+     "url": "https://youtu.be/xZbfrWPg7-8",
+     "title": "Premium Korean Boneless Goodness | Bonchon Bonless Chikin",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT15S",
+     "views": 7450,
+     "likes": 64,
+     "comments": 3
+    },
+    {
+     "id": "iA3nRJ4-dW8",
+     "url": "https://youtu.be/iA3nRJ4-dW8",
+     "title": "Korean Cravings On-the-Go | Bonchon Box To Share",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT13S",
+     "views": 43614,
+     "likes": 682,
+     "comments": 0
+    },
+    {
+     "id": "ysA6dnRyu4I",
+     "url": "https://youtu.be/ysA6dnRyu4I",
+     "title": "Give in to Your Group Cravings | Bonchon Box To Share",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT19S",
+     "views": 6583,
+     "likes": 38,
+     "comments": 1
+    },
+    {
+     "id": "fXaDcpZwNt8",
+     "url": "https://youtu.be/fXaDcpZwNt8",
+     "title": "‘Yo Favorite Premium Korean Frozen Yogurt | Bonchon KoYo",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT10S",
+     "views": 750,
+     "likes": 6,
+     "comments": 0
+    },
+    {
+     "id": "Orac_3c1vmo",
+     "url": "https://youtu.be/Orac_3c1vmo",
+     "title": "Bibimbowl Craving? | Bonchon Sizzling Bibimbowl",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT16S",
+     "views": 7945,
+     "likes": 30,
+     "comments": 0
+    },
+    {
+     "id": "sEArfkQDcEA",
+     "url": "https://youtu.be/sEArfkQDcEA",
+     "title": "Indulge your Korean Yogurt Craving | Bonchon KoYo",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2024-08-02",
+     "duration": "PT22S",
+     "views": 397,
+     "likes": 1,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "brand": "Kyochon",
+   "found": true,
+   "matched_title": "KyochonUSA",
+   "channel_id": "UCWi1Xm952Gmv3XWbJb-rTqw",
+   "country": null,
+   "subscribers": 0,
+   "total_views": 215,
+   "video_count": 2,
+   "recent_videos": [
+    {
+     "id": "QZuNYfzlB2Q",
+     "url": "https://youtu.be/QZuNYfzlB2Q",
+     "title": "Kyochon chicken Apr.",
+     "channel": "KyochonUSA",
+     "published": "2013-06-28",
+     "duration": "PT16S",
+     "views": 93,
+     "likes": 0,
+     "comments": 0,
+     "top_comments": []
+    },
+    {
+     "id": "B6sOB7VhAPQ",
+     "url": "https://youtu.be/B6sOB7VhAPQ",
+     "title": "Kyochon chicken Apr.",
+     "channel": "KyochonUSA",
+     "published": "2013-06-28",
+     "duration": "PT16S",
+     "views": 122,
+     "likes": 3,
+     "comments": 0,
+     "top_comments": []
+    }
+   ]
+  },
+  {
+   "brand": "Pelicana",
+   "found": true,
+   "matched_title": "Pelicana Chicken",
+   "channel_id": "UC-L5Qr3M3t97EfELL3lXP5w",
+   "country": null,
+   "subscribers": 235,
+   "total_views": 145676,
+   "video_count": 118,
+   "recent_videos": [
+    {
+     "id": "SmU0pgEwEw4",
+     "url": "https://youtu.be/SmU0pgEwEw4",
+     "title": "Enough scrolling, the search is over and dinner is served at Pelicana Chicken. 🍗",
+     "channel": "Pelicana Chicken",
+     "published": "2026-07-02",
+     "duration": "PT12S",
+     "views": 174,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "BjBWHzvua9w",
+     "url": "https://youtu.be/BjBWHzvua9w",
+     "title": "Rosé Tteokbokki with cheese ❤️‍🔥 The perfect balance of creamy, savory sauce with a hint of spice.",
+     "channel": "Pelicana Chicken",
+     "published": "2026-05-19",
+     "duration": "PT10S",
+     "views": 766,
+     "likes": 11,
+     "comments": 0
+    },
+    {
+     "id": "2fmfCkFj4SY",
+     "url": "https://youtu.be/2fmfCkFj4SY",
+     "title": "Cupbop (Smoky Hot) got us feeling good 😋 Order now for lunch!",
+     "channel": "Pelicana Chicken",
+     "published": "2026-05-14",
+     "duration": "PT16S",
+     "views": 420,
+     "likes": 5,
+     "comments": 0
+    },
+    {
+     "id": "8JmFeWiltII",
+     "url": "https://youtu.be/8JmFeWiltII",
+     "title": "Served HOT",
+     "channel": "Pelicana Chicken",
+     "published": "2026-01-27",
+     "duration": "PT9S",
+     "views": 202,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "tXKqWmpvVU0",
+     "url": "https://youtu.be/tXKqWmpvVU0",
+     "title": "Pelicana 🤝 your cravings. #pelicanausa #westcoastpelicana",
+     "channel": "Pelicana Chicken",
+     "published": "2026-01-27",
+     "duration": "PT6S",
+     "views": 2553,
+     "likes": 30,
+     "comments": 0,
+     "top_comments": []
+    },
+    {
+     "id": "RSS3LLiQpzs",
+     "url": "https://youtu.be/RSS3LLiQpzs",
+     "title": "Welcome to Pelicana Chicken 🍗🔥 Meet all your flavor needs! #pelicanausa  #pelicanachicken",
+     "channel": "Pelicana Chicken",
+     "published": "2025-05-28",
+     "duration": "PT11S",
+     "views": 295,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "A4tMemFyF7c",
+     "url": "https://youtu.be/A4tMemFyF7c",
+     "title": "📍 Pelicana Chicken in Houston, Texas",
+     "channel": "Pelicana Chicken",
+     "published": "2025-04-25",
+     "duration": "PT18S",
+     "views": 2119,
+     "likes": 18,
+     "comments": 0
+    },
+    {
+     "id": "iYohF3K3ek8",
+     "url": "https://youtu.be/iYohF3K3ek8",
+     "title": "Pelicana Artesia got the heat 🔥",
+     "channel": "Pelicana Chicken",
+     "published": "2025-04-14",
+     "duration": "PT16S",
+     "views": 145,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "XTUMx8pNC3Q",
+     "url": "https://youtu.be/XTUMx8pNC3Q",
+     "title": "LUNCH DINNER & SNACKS at Pelicana Chicken",
+     "channel": "Pelicana Chicken",
+     "published": "2025-04-07",
+     "duration": "PT12S",
+     "views": 2328,
+     "likes": 15,
+     "comments": 0,
+     "top_comments": []
+    },
+    {
+     "id": "nWOSF2HONgc",
+     "url": "https://youtu.be/nWOSF2HONgc",
+     "title": "What's your go-to order?Whatever it is, you can't forget the drinks! 🍻",
+     "channel": "Pelicana Chicken",
+     "published": "2025-03-31",
+     "duration": "PT18S",
+     "views": 955,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "zcUQeuub8Fc",
+     "url": "https://youtu.be/zcUQeuub8Fc",
+     "title": "Best Korean Fried Chicken in Rancho Cucamonga!",
+     "channel": "Pelicana Chicken",
+     "published": "2025-03-26",
+     "duration": "PT19S",
+     "views": 729,
+     "likes": 14,
+     "comments": 0
+    },
+    {
+     "id": "GbVg8TASmWo",
+     "url": "https://youtu.be/GbVg8TASmWo",
+     "title": "Pelicana Chicken in Koreatown, Los Angeles!",
+     "channel": "Pelicana Chicken",
+     "published": "2025-03-24",
+     "duration": "PT19S",
+     "views": 626,
+     "likes": 4,
+     "comments": 0
+    },
+    {
+     "id": "On8xY-1B-W4",
+     "url": "https://youtu.be/On8xY-1B-W4",
+     "title": "NEW ARRIVALS! 1. White Crunch or Spicy White Crunch 2. White Garlic Fries 3. Truffle Fries",
+     "channel": "Pelicana Chicken",
+     "published": "2025-03-10",
+     "duration": "PT33S",
+     "views": 187,
+     "likes": 7,
+     "comments": 0
+    },
+    {
+     "id": "mXB405iijio",
+     "url": "https://youtu.be/mXB405iijio",
+     "title": "Pelicana in KTOWN, LA!",
+     "channel": "Pelicana Chicken",
+     "published": "2025-02-27",
+     "duration": "PT26S",
+     "views": 602,
+     "likes": 11,
+     "comments": 0
+    },
+    {
+     "id": "vSiuu8GbRUY",
+     "url": "https://youtu.be/vSiuu8GbRUY",
+     "title": "Spend your #valentinesday with Pelicana & end it on a sweet note w/ Peli Balls (Choco or Caramel) 😋😋",
+     "channel": "Pelicana Chicken",
+     "published": "2025-02-12",
+     "duration": "PT18S",
+     "views": 585,
+     "likes": 18,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "brand": "Coqodaq",
+   "found": true,
+   "matched_title": "💮COQODAQ💮",
+   "channel_id": "UCnQNGiPsiRsBhpc6P5xIhhw",
+   "country": null,
+   "subscribers": 0,
+   "total_views": 11,
+   "video_count": 1,
+   "recent_videos": [
+    {
+     "id": "1uAgXj79HAY",
+     "url": "https://youtu.be/1uAgXj79HAY",
+     "title": "Ghibli",
+     "channel": "💮COQODAQ💮",
+     "published": "2020-11-17",
+     "duration": "PT1M1S",
+     "views": 11,
+     "likes": 1,
+     "comments": 0,
+     "top_comments": []
+    }
+   ]
+  },
+  {
+   "brand": "NeNe Chicken",
+   "found": true,
+   "matched_title": "Nene Chicken",
+   "channel_id": "UCVIP2BWINTljwfQdaeHWmfA",
+   "country": null,
+   "subscribers": 14,
+   "total_views": 2837,
+   "video_count": 4,
+   "recent_videos": [
+    {
+     "id": "0oofcnaUS2w",
+     "url": "https://youtu.be/0oofcnaUS2w",
+     "title": "Nene Chicken Malaysia | Iftar With Hani & Friends ✨",
+     "channel": "Nene Chicken",
+     "published": "2019-06-15",
+     "duration": "PT3M3S",
+     "views": 122,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "HYDhSrRDkgI",
+     "url": "https://youtu.be/HYDhSrRDkgI",
+     "title": "Nene Chicken Kuching International Marathon 2018",
+     "channel": "Nene Chicken",
+     "published": "2018-09-03",
+     "duration": "PT2M7S",
+     "views": 269,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "KkdbvFvgbY8",
+     "url": "https://youtu.be/KkdbvFvgbY8",
+     "title": "Nene Chicken Plaza Merdeka @ Kuching, Sarawak",
+     "channel": "Nene Chicken",
+     "published": "2018-09-03",
+     "duration": "PT1M59S",
+     "views": 1360,
+     "likes": 11,
+     "comments": 0,
+     "top_comments": []
+    },
+    {
+     "id": "9iq6_OS06C4",
+     "url": "https://youtu.be/9iq6_OS06C4",
+     "title": "Nene Chicken Malaysia Grand Launch @ Genting Skyway Avenue",
+     "channel": "Nene Chicken",
+     "published": "2018-09-03",
+     "duration": "PT1M39S",
+     "views": 1086,
+     "likes": 2,
+     "comments": 0,
+     "top_comments": []
+    }
+   ]
+  },
+  {
+   "brand": "Mom's Touch",
+   "found": true,
+   "matched_title": "Moms for Liberty Washington County RI USA",
+   "channel_id": "UCVoM38EwcgrT39O9fDXwhYA",
+   "country": null,
+   "subscribers": 9,
+   "total_views": 4089,
+   "video_count": 20,
+   "recent_videos": [
+    {
+     "id": "GwhVxba2IXA",
+     "url": "https://youtu.be/GwhVxba2IXA",
+     "title": "Helena agrees that boys should play in girls sports.",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-10-09",
+     "duration": "PT29S",
+     "views": 253,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "3gbJm9sYa_g",
+     "url": "https://youtu.be/3gbJm9sYa_g",
+     "title": "Trans child activist Kristen Lancaster obsesses over Moms for Liberty while no members are present.",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-07-17",
+     "duration": "PT3M34S",
+     "views": 54,
+     "likes": 2,
+     "comments": 0
+    },
+    {
+     "id": "NNTm6_vJa6E",
+     "url": "https://youtu.be/NNTm6_vJa6E",
+     "title": "Common sense knows no single political party! When the Democrats leave you, people walk away!",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-07-08",
+     "duration": "PT39S",
+     "views": 1200,
+     "likes": 9,
+     "comments": 0,
+     "top_comments": []
+    },
+    {
+     "id": "9VjFRHJ6qR0",
+     "url": "https://youtu.be/9VjFRHJ6qR0",
+     "title": "Standing for Truth",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-07-08",
+     "duration": "PT2M56S",
+     "views": 9,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "jB9TrNGglVI",
+     "url": "https://youtu.be/jB9TrNGglVI",
+     "title": "Republican gubernatorial nominee Elaine Pelino speaks at the RI GOP Convention 2026",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-06-28",
+     "duration": "PT4M25S",
+     "views": 759,
+     "likes": 6,
+     "comments": 3,
+     "top_comments": [
+      {
+       "text": "Good luck and god bless this fine lady",
+       "likes": 2
+      },
+      {
+       "text": "PELINO FOR RI GOV !",
+       "likes": 0
+      }
+     ]
+    },
+    {
+     "id": "Fo1XaJAZMXI",
+     "url": "https://youtu.be/Fo1XaJAZMXI",
+     "title": "Rhode Island Chair of Washington County nominates Elaine Pelino for Governor  at RIGOP Convention. ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-06-26",
+     "duration": "PT3M10S",
+     "views": 37,
+     "likes": 3,
+     "comments": 0
+    },
+    {
+     "id": "JSopriEd1uw",
+     "url": "https://youtu.be/JSopriEd1uw",
+     "title": "RI Chapter Chair, Amy Rodrigues addresses Newport School Committee in 2024 regarding Title IX. ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-06-25",
+     "duration": "PT3M13S",
+     "views": 8,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "woeH2X8f7wY",
+     "url": "https://youtu.be/woeH2X8f7wY",
+     "title": "District 39 House Representatives Megan Cotter promotes transgender policies in schools in Chariho.",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-05-17",
+     "duration": "PT1M14S",
+     "views": 162,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "id": "QE7FcA_5yfE",
+     "url": "https://youtu.be/QE7FcA_5yfE",
+     "title": "Amy Rodrigues: Washington County Rhode Island Chapter Chair. Standing for Truth 🗽🇺🇸",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-05-16",
+     "duration": "PT3M16S",
+     "views": 21,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "wuqW-sKQ7EY",
+     "url": "https://youtu.be/wuqW-sKQ7EY",
+     "title": "When DHS is shut down, child predators act without fear. HSI is a vital division! Find the children ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-03-18",
+     "duration": "PT8M7S",
+     "views": 16,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "gbEd8VF0ji0",
+     "url": "https://youtu.be/gbEd8VF0ji0",
+     "title": "Education portion of the Hopkinton budget 2026 ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-02-10",
+     "duration": "PT8M22S",
+     "views": 514,
+     "likes": 1,
+     "comments": 0
+    },
+    {
+     "id": "TS5FCMV6JGg",
+     "url": "https://youtu.be/TS5FCMV6JGg",
+     "title": "Mock session at Patriot Academy in Texas.",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2026-01-31",
+     "duration": "PT2M4S",
+     "views": 191,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "-WG9t7AmBmU",
+     "url": "https://youtu.be/-WG9t7AmBmU",
+     "title": "Former Chariho SC Chair thinks SEL teaches manners. Completely out of touch. ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2025-12-17",
+     "duration": "PT2M9S",
+     "views": 34,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "mSRO3FOaUzs",
+     "url": "https://youtu.be/mSRO3FOaUzs",
+     "title": "Muddy Pudding chooses to virtue signal after hearing about the attack of 10yo girl in school. ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2025-12-17",
+     "duration": "PT2M21S",
+     "views": 24,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "x552WhYXmfo",
+     "url": "https://youtu.be/x552WhYXmfo",
+     "title": "Chariho parent speaks out against lack of accountability for daughters assault from a male student. ",
+     "channel": "Moms for Liberty Washington County RI USA",
+     "published": "2025-12-17",
+     "duration": "PT4M23S",
+     "views": 40,
+     "likes": 1,
+     "comments": 0
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "query": "Korean fried chicken NYC",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "zPkyOTgTuEg",
+     "url": "https://youtu.be/zPkyOTgTuEg",
+     "title": "Korean Fried Chicken🇰🇷 vs Black Fried Chicken✊🏿",
+     "channel": "Danny Kim",
+     "published": "2026-08-09",
+     "duration": "PT1M38S",
+     "views": 33031198,
+     "likes": 1579860,
+     "comments": 17973,
+     "top_comments": [
+      {
+       "text": "0% rasicm\n0% stereotypes\n100% Respect for each others culture \n100% tasty food",
+       "likes": 43513
+      },
+      {
+       "text": "Appreciating each other's culture is how we all win. Both look absolutely BANGIN",
+       "likes": 83903
+      },
+      {
+       "text": "Let's not forget who taught Koreans how to fry chicken during the Korean war. This isn't a versus, this is an appreciation of two cultures that came together ❤",
+       "likes": 52156
+      },
+      {
+       "text": "0% Racism\n50% Respecting eachother's culture\n50% GOOD FOOD",
+       "likes": 538
+      },
+      {
+       "text": "Bro i love how they respect each others culture instead trash talking to make their chicken look better\n(Edit: I was not expecting this much likes😭)",
+       "likes": 37253
+      },
+      {
+       "text": "When Soul food and Seoul food comes together. Salute to the Korean people 🫡",
+       "likes": 31517
+      }
+     ]
+    },
+    {
+     "id": "UrdI3MQHIGg",
+     "url": "https://youtu.be/UrdI3MQHIGg",
+     "title": "“BEST Fried Chicken in USA”🍗🇺🇸",
+     "channel": "ShoPhoCho",
+     "published": "2026-05-23",
+     "duration": "PT1M11S",
+     "views": 6885759,
+     "likes": 299046,
+     "comments": 2585,
+     "top_comments": [
+      {
+       "text": "the chef only maxed out the chicken skill tree",
+       "likes": 59563
+      },
+      {
+       "text": "Bro is brutally honest 😭",
+       "likes": 19722
+      },
+      {
+       "text": "He did say “best fried chicken” not “best fried chicken & sides” 😂😂😂😅",
+       "likes": 6859
+      },
+      {
+       "text": "Nga nose was dripping from the first bite of that cornbread 😭",
+       "likes": 1316
+      },
+      {
+       "text": "You can tell that man absolutely adores cooking chicken",
+       "likes": 747
+      },
+      {
+       "text": "Notice how his demeanor completely changed once he bit the chicken 😂",
+       "likes": 3337
+      }
+     ]
+    },
+    {
+     "id": "q7YhpGfcVXo",
+     "url": "https://youtu.be/q7YhpGfcVXo",
+     "title": "How NYC’s Best Fried Chicken Sandwich is Made | Made to Order | Bon Appétit",
+     "channel": "Bon Appétit",
+     "published": "2026-02-17",
+     "duration": "PT9M30S",
+     "views": 1928185,
+     "likes": 30402,
+     "comments": 603,
+     "top_comments": [
+      {
+       "text": "This guys is a natural on camera, you got to get him back",
+       "likes": 2916
+      },
+      {
+       "text": "I love chefs who know exactly what they are doing",
+       "likes": 2284
+      },
+      {
+       "text": "Worked at Michelin star restaurants and now serves sandwiches, he's basically The Bear",
+       "likes": 1795
+      },
+      {
+       "text": "you know somebody really loves food when they know and can explain the difference between crunchy and crispy like this dude did 💯",
+       "likes": 1092
+      },
+      {
+       "text": "structural integrity is soo important. I absolutely hate it when you get something to eat with your hands, but it falls apart the second you touch it.",
+       "likes": 346
+      },
+      {
+       "text": "7:06 find someone that looks at you the way this guy looks at chicken.",
+       "likes": 424
+      }
+     ]
+    },
+    {
+     "id": "i_WXGY9sF2s",
+     "url": "https://youtu.be/i_WXGY9sF2s",
+     "title": "Ranking The BEST Fried Chicken in America!",
+     "channel": "Koreanosh",
+     "published": "2026-03-01",
+     "duration": "PT54S",
+     "views": 2836428,
+     "likes": 89342,
+     "comments": 1337
+    },
+    {
+     "id": "rfzhDJJmUYU",
+     "url": "https://youtu.be/rfzhDJJmUYU",
+     "title": "This Is One of The Most Hyped Up New Restaurants In NJ, Big Chuck Korean Fried Chicken",
+     "channel": "Mo's Tasting",
+     "published": "2026-04-05",
+     "duration": "PT2M59S",
+     "views": 1645647,
+     "likes": 97025,
+     "comments": 783
+    },
+    {
+     "id": "LRR9gesrvhI",
+     "url": "https://youtu.be/LRR9gesrvhI",
+     "title": "Trying what people say is the best Korean fried chicken in LA with @Pepsi ​⁠ #pepsipartner",
+     "channel": "Jack's Dining Room ",
+     "published": "2026-05-20",
+     "duration": "PT1M37S",
+     "views": 1461547,
+     "likes": 88096,
+     "comments": 861
+    },
+    {
+     "id": "0rpX27YrRSQ",
+     "url": "https://youtu.be/0rpX27YrRSQ",
+     "title": "Korean Fried Chicken Tenders 🍗 #food #koreanfood #koreanfriedchicken #chickentenders #crispychicken",
+     "channel": "Platedbyyuri",
+     "published": "2026-10-12",
+     "duration": "PT25S",
+     "views": 1687678,
+     "likes": 26040,
+     "comments": 50
+    },
+    {
+     "id": "eDnX0xN1UzQ",
+     "url": "https://youtu.be/eDnX0xN1UzQ",
+     "title": "한국인 셰프가 팔지만 너무 맛없는 치킨",
+     "channel": "뉴욕세끼 NYeat",
+     "published": "2026-08-19",
+     "duration": "PT59S",
+     "views": 1153732,
+     "likes": 14041,
+     "comments": 737
+    },
+    {
+     "id": "Ffb6jokgHy0",
+     "url": "https://youtu.be/Ffb6jokgHy0",
+     "title": "Ranking The BEST Korean Fried Chicken Flavor!",
+     "channel": "Koreanosh",
+     "published": "2026-09-24",
+     "duration": "PT1M4S",
+     "views": 1112045,
+     "likes": 32434,
+     "comments": 259
+    },
+    {
+     "id": "SuDexXKY0PA",
+     "url": "https://youtu.be/SuDexXKY0PA",
+     "title": "Korean Fried Chicken Burger EP-3",
+     "channel": "Rohit Ghosh",
+     "published": "2026-04-08",
+     "duration": "PT1M4S",
+     "views": 999178,
+     "likes": 45727,
+     "comments": 222
+    }
+   ]
+  },
+  {
+   "query": "best Korean fried chicken New York",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "zPkyOTgTuEg",
+     "url": "https://youtu.be/zPkyOTgTuEg",
+     "title": "Korean Fried Chicken🇰🇷 vs Black Fried Chicken✊🏿",
+     "channel": "Danny Kim",
+     "published": "2026-08-09",
+     "duration": "PT1M38S",
+     "views": 33031198,
+     "likes": 1579860,
+     "comments": 17973,
+     "top_comments": [
+      {
+       "text": "0% rasicm\n0% stereotypes\n100% Respect for each others culture \n100% tasty food",
+       "likes": 43513
+      },
+      {
+       "text": "Appreciating each other's culture is how we all win. Both look absolutely BANGIN",
+       "likes": 83903
+      },
+      {
+       "text": "Let's not forget who taught Koreans how to fry chicken during the Korean war. This isn't a versus, this is an appreciation of two cultures that came together ❤",
+       "likes": 52156
+      },
+      {
+       "text": "0% Racism\n50% Respecting eachother's culture\n50% GOOD FOOD",
+       "likes": 538
+      },
+      {
+       "text": "Bro i love how they respect each others culture instead trash talking to make their chicken look better\n(Edit: I was not expecting this much likes😭)",
+       "likes": 37253
+      },
+      {
+       "text": "When Soul food and Seoul food comes together. Salute to the Korean people 🫡",
+       "likes": 31517
+      }
+     ]
+    },
+    {
+     "id": "RQ1Tiga6dck",
+     "url": "https://youtu.be/RQ1Tiga6dck",
+     "title": "Best Homemade Korean Fried Chicken",
+     "channel": "Nick's Kitchen",
+     "published": "2026-07-24",
+     "duration": "PT6M17S",
+     "views": 5256625,
+     "likes": 24814,
+     "comments": 684,
+     "top_comments": [
+      {
+       "text": "Hi Nick, I wanted to give some feedback as an avid watcher of your channel, that the slower videos when this channel started, with the calm B-roll shots and warm, peaceful lighting, were more enjoyable and therapeutic for me!",
+       "likes": 57
+      },
+      {
+       "text": "Wow you even made pickled radish?! As a Korean, this recipe is 100% approved.",
+       "likes": 140
+      },
+      {
+       "text": "치킨 무 만드는 거 보고 진심을 느껴버렸다 ㅋㅋㅋ",
+       "likes": 511
+      },
+      {
+       "text": "The longer videos seemed more personal and definitely way more enjoyable",
+       "likes": 136
+      },
+      {
+       "text": "Uncle Roger is Upset lol",
+       "likes": 98
+      },
+      {
+       "text": "​Ingredients\n​Meats & Protein: 500g chicken, 500g mutton, 2 eggs\n​Carbs: 2 cups cooked & chilled basmati rice, 4 packets Maggi & 4 packets Yippee (with tastemakers)\n​Liquid Base: 1 L chicken stock, 250ml Appy Fizz, 250ml Sprite\n​Aromatics & Veggies: 3 tbsp minced garlic, 3 tbsp m",
+       "likes": 263
+      }
+     ]
+    },
+    {
+     "id": "UrdI3MQHIGg",
+     "url": "https://youtu.be/UrdI3MQHIGg",
+     "title": "“BEST Fried Chicken in USA”🍗🇺🇸",
+     "channel": "ShoPhoCho",
+     "published": "2026-05-23",
+     "duration": "PT1M11S",
+     "views": 6885759,
+     "likes": 299046,
+     "comments": 2585,
+     "top_comments": [
+      {
+       "text": "the chef only maxed out the chicken skill tree",
+       "likes": 59563
+      },
+      {
+       "text": "Bro is brutally honest 😭",
+       "likes": 19722
+      },
+      {
+       "text": "He did say “best fried chicken” not “best fried chicken & sides” 😂😂😂😅",
+       "likes": 6859
+      },
+      {
+       "text": "Nga nose was dripping from the first bite of that cornbread 😭",
+       "likes": 1316
+      },
+      {
+       "text": "You can tell that man absolutely adores cooking chicken",
+       "likes": 747
+      },
+      {
+       "text": "Notice how his demeanor completely changed once he bit the chicken 😂",
+       "likes": 3337
+      }
+     ]
+    },
+    {
+     "id": "q7YhpGfcVXo",
+     "url": "https://youtu.be/q7YhpGfcVXo",
+     "title": "How NYC’s Best Fried Chicken Sandwich is Made | Made to Order | Bon Appétit",
+     "channel": "Bon Appétit",
+     "published": "2026-02-17",
+     "duration": "PT9M30S",
+     "views": 1928185,
+     "likes": 30402,
+     "comments": 603
+    },
+    {
+     "id": "i_WXGY9sF2s",
+     "url": "https://youtu.be/i_WXGY9sF2s",
+     "title": "Ranking The BEST Fried Chicken in America!",
+     "channel": "Koreanosh",
+     "published": "2026-03-01",
+     "duration": "PT54S",
+     "views": 2836428,
+     "likes": 89342,
+     "comments": 1337
+    },
+    {
+     "id": "BWcYi-Xfmz8",
+     "url": "https://youtu.be/BWcYi-Xfmz8",
+     "title": "Best Korean Fried Chicken in Chicago?? @kcoopchicken #shorts",
+     "channel": "Derek",
+     "published": "2026-11-22",
+     "duration": "PT1M25S",
+     "views": 2453816,
+     "likes": 101876,
+     "comments": 588
+    },
+    {
+     "id": "rfzhDJJmUYU",
+     "url": "https://youtu.be/rfzhDJJmUYU",
+     "title": "This Is One of The Most Hyped Up New Restaurants In NJ, Big Chuck Korean Fried Chicken",
+     "channel": "Mo's Tasting",
+     "published": "2026-04-05",
+     "duration": "PT2M59S",
+     "views": 1645647,
+     "likes": 97025,
+     "comments": 783
+    },
+    {
+     "id": "LRR9gesrvhI",
+     "url": "https://youtu.be/LRR9gesrvhI",
+     "title": "Trying what people say is the best Korean fried chicken in LA with @Pepsi ​⁠ #pepsipartner",
+     "channel": "Jack's Dining Room ",
+     "published": "2026-05-20",
+     "duration": "PT1M37S",
+     "views": 1461547,
+     "likes": 88096,
+     "comments": 861
+    },
+    {
+     "id": "vxr5tJY4e7s",
+     "url": "https://youtu.be/vxr5tJY4e7s",
+     "title": "KOREAN FRIED CHICKEN Test mit @AbuGoku9999 in Berlin 😋🍗 | Arda Saatci",
+     "channel": "Arda Saatçi",
+     "published": "2026-09-13",
+     "duration": "PT26M40S",
+     "views": 1904180,
+     "likes": 36664,
+     "comments": 534
+    },
+    {
+     "id": "K4qNHkGpUk8",
+     "url": "https://youtu.be/K4qNHkGpUk8",
+     "title": "They Spent $10 Million Perfecting This Fried Chicken... and I Stole It.",
+     "channel": "NOT ANOTHER COOKING SHOW",
+     "published": "2026-06-17",
+     "duration": "PT24M38S",
+     "views": 574818,
+     "likes": 15755,
+     "comments": 544
+    }
+   ]
+  },
+  {
+   "query": "Korean fried chicken New Jersey",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "XcMC1Io_L10",
+     "url": "https://youtu.be/XcMC1Io_L10",
+     "title": "Trying Some of The Best Fried Chicken In New Jersey, Chicken Holiday In Bridgewater NJ",
+     "channel": "Mo's Tasting",
+     "published": "2026-05-12",
+     "duration": "PT2M55S",
+     "views": 2489201,
+     "likes": 152318,
+     "comments": 1074,
+     "top_comments": [
+      {
+       "text": "That kitchen equipment is immaculately clean. No wonder he’s stayed open for so long and that food is quality.",
+       "likes": 10399
+      },
+      {
+       "text": "W customer service",
+       "likes": 16312
+      },
+      {
+       "text": "Just over 4 decades of hard work. I respect that.",
+       "likes": 7240
+      },
+      {
+       "text": "My man eating with the lid a seasoned vet",
+       "likes": 3002
+      },
+      {
+       "text": "That chicken looked perfect",
+       "likes": 4368
+      },
+      {
+       "text": "I think it was too chikeny for him",
+       "likes": 3978
+      }
+     ]
+    },
+    {
+     "id": "q7YhpGfcVXo",
+     "url": "https://youtu.be/q7YhpGfcVXo",
+     "title": "How NYC’s Best Fried Chicken Sandwich is Made | Made to Order | Bon Appétit",
+     "channel": "Bon Appétit",
+     "published": "2026-02-17",
+     "duration": "PT9M30S",
+     "views": 1928185,
+     "likes": 30402,
+     "comments": 603,
+     "top_comments": [
+      {
+       "text": "This guys is a natural on camera, you got to get him back",
+       "likes": 2916
+      },
+      {
+       "text": "I love chefs who know exactly what they are doing",
+       "likes": 2284
+      },
+      {
+       "text": "Worked at Michelin star restaurants and now serves sandwiches, he's basically The Bear",
+       "likes": 1795
+      },
+      {
+       "text": "you know somebody really loves food when they know and can explain the difference between crunchy and crispy like this dude did 💯",
+       "likes": 1092
+      },
+      {
+       "text": "structural integrity is soo important. I absolutely hate it when you get something to eat with your hands, but it falls apart the second you touch it.",
+       "likes": 346
+      },
+      {
+       "text": "7:06 find someone that looks at you the way this guy looks at chicken.",
+       "likes": 424
+      }
+     ]
+    },
+    {
+     "id": "Iv2J4Q2TB5k",
+     "url": "https://youtu.be/Iv2J4Q2TB5k",
+     "title": "First time @BJsRestaurants! #bjsbrewhouse #bjsrestaurant #friedchicken#foodie #bjsrestaurantspartner",
+     "channel": "KarissaEats",
+     "published": "2026-07-08",
+     "duration": "PT41S",
+     "views": 2095340,
+     "likes": 111410,
+     "comments": 295,
+     "top_comments": [
+      {
+       "text": "Mad respect for not rating the food in a sponsored post. Food still looks delicious!",
+       "likes": 3901
+      },
+      {
+       "text": "My bf used to work at BJ's and bring home pizza, pasta, burgers, and wings. Too bad the corporate culture was kinda toxic 😢 but I miss those pizzas soooo much",
+       "likes": 2332
+      },
+      {
+       "text": "They way she describes everything is just so warm 😭",
+       "likes": 502
+      },
+      {
+       "text": "The garlic knots they have on the kids snack plates are awesome. My four younger siblings are psychos who don’t like garlic so I got them even as a teen",
+       "likes": 92
+      },
+      {
+       "text": "I didn’t even realize it was an ad at first lol- but great vid and the food looked great ❤❤",
+       "likes": 287
+      },
+      {
+       "text": "Hahaha I thought you meant the BJ warehouse store and I almost got in the car!",
+       "likes": 88
+      }
+     ]
+    },
+    {
+     "id": "rfzhDJJmUYU",
+     "url": "https://youtu.be/rfzhDJJmUYU",
+     "title": "This Is One of The Most Hyped Up New Restaurants In NJ, Big Chuck Korean Fried Chicken",
+     "channel": "Mo's Tasting",
+     "published": "2026-04-05",
+     "duration": "PT2M59S",
+     "views": 1645647,
+     "likes": 97025,
+     "comments": 783
+    },
+    {
+     "id": "BN2SVsZoqrU",
+     "url": "https://youtu.be/BN2SVsZoqrU",
+     "title": "cajun tender meal 🚩",
+     "channel": "Krispy Krunchy Paterson",
+     "published": "2026-01-20",
+     "duration": "PT10S",
+     "views": 2629599,
+     "likes": 33658,
+     "comments": 530
+    },
+    {
+     "id": "2bVfbfao6DA",
+     "url": "https://youtu.be/2bVfbfao6DA",
+     "title": "Reviewing One of The Highest Rated Restaurants In Newark NJ, Rocket Fuel Wings",
+     "channel": "Mo's Tasting",
+     "published": "2026-04-04",
+     "duration": "PT3M",
+     "views": 486154,
+     "likes": 31699,
+     "comments": 425
+    },
+    {
+     "id": "lvf2liXp1zM",
+     "url": "https://youtu.be/lvf2liXp1zM",
+     "title": "Is This Really One of The Best Jerk Chicken Restaurants In New Jersey? R’SZN In Irvington NJ",
+     "channel": "Mo's Tasting",
+     "published": "2026-03-23",
+     "duration": "PT1M41S",
+     "views": 253728,
+     "likes": 17880,
+     "comments": 793
+    },
+    {
+     "id": "Vn0Nd3RFAns",
+     "url": "https://youtu.be/Vn0Nd3RFAns",
+     "title": "Is This Really One of The Best Fried Chicken Restaurants In NJ? Broadway Chicken",
+     "channel": "Mo's Tasting",
+     "published": "2025-12-14",
+     "duration": "PT2M48S",
+     "views": 209398,
+     "likes": 11857,
+     "comments": 286
+    },
+    {
+     "id": "-UpAzO_uRUg",
+     "url": "https://youtu.be/-UpAzO_uRUg",
+     "title": "Is This Really One of The Best Korean Fried Chicken Restaurants? SFC",
+     "channel": "Mo's Tasting",
+     "published": "2025-12-21",
+     "duration": "PT2M36S",
+     "views": 124095,
+     "likes": 6959,
+     "comments": 138
+    },
+    {
+     "id": "YI49T-Httko",
+     "url": "https://youtu.be/YI49T-Httko",
+     "title": "I Tried NYC’s Most Famous Fried Chicken So You Don’t Have To!",
+     "channel": "sadeandthecity",
+     "published": "2026-09-04",
+     "duration": "PT15M",
+     "views": 120235,
+     "likes": 2625,
+     "comments": 364
+    }
+   ]
+  },
+  {
+   "query": "Coqodaq NYC review",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "K4qNHkGpUk8",
+     "url": "https://youtu.be/K4qNHkGpUk8",
+     "title": "They Spent $10 Million Perfecting This Fried Chicken... and I Stole It.",
+     "channel": "NOT ANOTHER COOKING SHOW",
+     "published": "2026-06-17",
+     "duration": "PT24M38S",
+     "views": 574818,
+     "likes": 15755,
+     "comments": 544,
+     "top_comments": [
+      {
+       "text": "Cometeer is giving you guys $20 off so Grab your World Mug Experience before it’s gone at https://cometeer.com/notanothercookingshow20",
+       "likes": 18
+      },
+      {
+       "text": "This has gotta be one of the more labor intensive recipes you've ever put on your channel, but man that end result looked fantastic.",
+       "likes": 180
+      },
+      {
+       "text": "Dude. This is remarkably similar to the restaurant. Bravo.",
+       "likes": 107
+      },
+      {
+       "text": "1:00 brine\n\n13:45 dredging \n\n20:42 second frying \n\n22:00 third frying",
+       "likes": 69
+      },
+      {
+       "text": "Just made this recipe using trimmed chicken thighs - following this recipe to a tee. I’m here to say: I have never had anything taste so good than this incredible fried chicken! This recipe is absolutely perfect! This is the best thing I have ever eaten, no question! The Colonel ",
+       "likes": 37
+      },
+      {
+       "text": "Stevie that comment “the chicken leg is kinda open, it’s got no respect” has me on the floor🤣🤣🤣🤣",
+       "likes": 90
+      }
+     ]
+    },
+    {
+     "id": "bLNm-xPYBX8",
+     "url": "https://youtu.be/bLNm-xPYBX8",
+     "title": "Is NYC’s Most Expensive Fried Chicken Worth It? | Day 5 of re-rating all Michelin restaurants",
+     "channel": "The OONies",
+     "published": "2026-05-19",
+     "duration": "PT18M26S",
+     "views": 3946,
+     "likes": 71,
+     "comments": 4,
+     "top_comments": [
+      {
+       "text": "Simon Kim gotta sponsor yall",
+       "likes": 2
+      },
+      {
+       "text": "servisuuuuu",
+       "likes": 0
+      }
+     ]
+    },
+    {
+     "id": "O3ZeFWn70Ao",
+     "url": "https://youtu.be/O3ZeFWn70Ao",
+     "title": "After all this hype i had to go for myself 🍗 #caviar #caviarchickennuggets #coqodaq #coqodaqnyc",
+     "channel": "Nina The Queen Foodie",
+     "published": "2026-10-02",
+     "duration": "PT1M1S",
+     "views": 5609,
+     "likes": 322,
+     "comments": 4,
+     "top_comments": [
+      {
+       "text": "This looks like a scam",
+       "likes": 4
+      },
+      {
+       "text": "No thank you",
+       "likes": 4
+      },
+      {
+       "text": "That looks sooo goooddd",
+       "likes": 0
+      },
+      {
+       "text": "hell no. looks tasty though",
+       "likes": 2
+      }
+     ]
+    },
+    {
+     "id": "Jkfgj9HxrUw",
+     "url": "https://youtu.be/Jkfgj9HxrUw",
+     "title": "Brunch in NYC 🥞 #nyc #brunch #pancake",
+     "channel": "Bri | Good Eats Only NYC",
+     "published": "2026-04-22",
+     "duration": "PT1M8S",
+     "views": 4346,
+     "likes": 431,
+     "comments": 5
+    },
+    {
+     "id": "xCZbkBZXni4",
+     "url": "https://youtu.be/xCZbkBZXni4",
+     "title": "Check out COQODAQ for their brunch #brunch #koreanfriedchicken #nyc",
+     "channel": "Brandon Hayes",
+     "published": "2026-05-20",
+     "duration": "PT1M",
+     "views": 3946,
+     "likes": 233,
+     "comments": 2
+    },
+    {
+     "id": "IpJSjloezaI",
+     "url": "https://youtu.be/IpJSjloezaI",
+     "title": "NYC best Korean fried chicken at Coqodaq 🍗🤎",
+     "channel": "Lauraskitchendiary",
+     "published": "2026-07-28",
+     "duration": "PT1M17S",
+     "views": 3214,
+     "likes": 74,
+     "comments": 0
+    },
+    {
+     "id": "SpBQjTbo2xk",
+     "url": "https://youtu.be/SpBQjTbo2xk",
+     "title": "Places I’d 100% Visit Again - Coqodaq in NYC ✨",
+     "channel": "Reneze Lopez",
+     "published": "2026-01-12",
+     "duration": "PT27S",
+     "views": 2569,
+     "likes": 20,
+     "comments": 1
+    },
+    {
+     "id": "Ory2Luu6eYU",
+     "url": "https://youtu.be/Ory2Luu6eYU",
+     "title": "COQODAQ restaurant week review :) #glutenfree #nycfood #figpartner",
+     "channel": "Gabby",
+     "published": "2026-09-01",
+     "duration": "PT52S",
+     "views": 2056,
+     "likes": 61,
+     "comments": 0
+    },
+    {
+     "id": "Wm00zDPNzi4",
+     "url": "https://youtu.be/Wm00zDPNzi4",
+     "title": "INSANE NYC RESTAURANT WEEK DEAL #restaurantweek #nyc #foodreview #nycfood #friedchicken #glutenfree",
+     "channel": "Alexis Decker",
+     "published": "2026-07-30",
+     "duration": "PT50S",
+     "views": 1651,
+     "likes": 60,
+     "comments": 2
+    },
+    {
+     "id": "Dml8mEnU83M",
+     "url": "https://youtu.be/Dml8mEnU83M",
+     "title": "Apple TV's Knife's Edge with Coqodaq Fried Chicken... But Is It Worth It?",
+     "channel": "Noah Eats!",
+     "published": "2025-12-23",
+     "duration": "PT13M37S",
+     "views": 1071,
+     "likes": 24,
+     "comments": 10
+    }
+   ]
+  },
+  {
+   "query": "bb.q chicken review",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "OEnx4q_CB8Y",
+     "url": "https://youtu.be/OEnx4q_CB8Y",
+     "title": "BBQ CHICKEN PASTA",
+     "channel": "Coen Sealey",
+     "published": "2026-02-19",
+     "duration": "PT1M40S",
+     "views": 39081881,
+     "likes": 1073941,
+     "comments": 6077,
+     "top_comments": [
+      {
+       "text": "“Okay I’ll shut up now”\n\n*Proceeds to never shut up*",
+       "likes": 10477
+      },
+      {
+       "text": "Macros per serve\nServes 4\nApprox 585 calories\nCarbs 57.5g\nProtein 40.8g\nFat 21.9g\n\nIngredients (for 4 serves)\n🥚 Egg pasta tagliatelle, 200g\n🍗 Chicken breast, 500g\n🧀 Light Philadelphia, 250g\n🧀 Light tasty shredded cheddar, 30g\n🍅 Polpa mutti crushed tomatoes, 400g\n🌶 Red capsicum, 1",
+       "likes": 91
+      },
+      {
+       "text": "There is no such thing as heavy on the garlic 😂",
+       "likes": 27127
+      },
+      {
+       "text": "“It’s Bloody Delicious” 𝗥𝘂𝗻𝗻𝗶𝗻𝗴 𝘁𝗼 𝘀𝗽𝗶𝘁 𝗶𝘁 𝗼𝘂𝘁”",
+       "likes": 268
+      },
+      {
+       "text": "\"Okay ill shut up now\"\n\nKeeps yapping about how the family loving it and how healthy it is",
+       "likes": 976
+      },
+      {
+       "text": "3% pasta\n97% other things\n(holy likes lol nice)\n(dont roast me idk how to cook gng)",
+       "likes": 17445
+      }
+     ]
+    },
+    {
+     "id": "icQDSc0Zj4c",
+     "url": "https://youtu.be/icQDSc0Zj4c",
+     "title": "Cheesy chicken fajita pasta bake recipe review",
+     "channel": "Louis Howard",
+     "published": "2026-02-09",
+     "duration": "PT1M50S",
+     "views": 42497192,
+     "likes": 1593462,
+     "comments": 15926,
+     "top_comments": [
+      {
+       "text": "\"Throw half your fridge in a tray and cook it\" ahh food",
+       "likes": 40600
+      },
+      {
+       "text": "My best advice, it doesn't matter who you cosplay as. They don't have to look like you. As long as you like the character then dress up as them simple as that",
+       "likes": 46399
+      },
+      {
+       "text": "\"I think mines bigger than yours... so is this tub\" 😭✋️",
+       "likes": 1910
+      },
+      {
+       "text": "We made this and it tastes great, but when I took it out of the oven, all the top pasta were hard and dry. I had to stir it all up, to get the cooked pasta on the bottom on the top, and the top pasta on the bottom in the juices. Which of course mixed in all the cheese on top. The",
+       "likes": 93
+      },
+      {
+       "text": "Who would have thought that pasta, chicken, sauce you like and garlic tastes good? Shocker that",
+       "likes": 19813
+      },
+      {
+       "text": "I can hear two guys in the distance saying, \"NOT APPROVED\"...",
+       "likes": 3859
+      }
+     ]
+    },
+    {
+     "id": "624otke32EQ",
+     "url": "https://youtu.be/624otke32EQ",
+     "title": "Trying Amish BBQ leg and thighs #amish #amishcountry #farmersmarket #food #amishcommunity",
+     "channel": "Steven in Amish Country",
+     "published": "2026-04-10",
+     "duration": "PT1M1S",
+     "views": 35787455,
+     "likes": 970895,
+     "comments": 6703,
+     "top_comments": [
+      {
+       "text": "Did bro just pre fire a \"you too\"",
+       "likes": 164002
+      },
+      {
+       "text": "$4?!?!? Did no one tell the Amish about inflation?? A dry chicken leg from a roadside BBQ would cost you at least $12 in most places. God bless the Amish...",
+       "likes": 9915
+      },
+      {
+       "text": "\"what are you spraying it with?\"\n\"Pesticide\".",
+       "likes": 9936
+      },
+      {
+       "text": "He’s gonna think about that “you too” for years 😅",
+       "likes": 4583
+      },
+      {
+       "text": "\"Have a good day\"  \"You too\" Steven calmly said to himself",
+       "likes": 74195
+      },
+      {
+       "text": "Bro said “you too” to himself 😭",
+       "likes": 42785
+      }
+     ]
+    },
+    {
+     "id": "LjWFQiheqEc",
+     "url": "https://youtu.be/LjWFQiheqEc",
+     "title": "Rating the NEW BBQ Platter from Costco",
+     "channel": "PhatVick, the Wingman🪽",
+     "published": "2026-07-08",
+     "duration": "PT1M57S",
+     "views": 26721102,
+     "likes": 828932,
+     "comments": 5345
+    },
+    {
+     "id": "dXvHkEye1dE",
+     "url": "https://youtu.be/dXvHkEye1dE",
+     "title": "I Found the Best Amish BBQ Ribs in Pennsylvania 🔥",
+     "channel": "Steven in Amish Country",
+     "published": "2026-06-19",
+     "duration": "PT1M3S",
+     "views": 10203147,
+     "likes": 352570,
+     "comments": 5650
+    },
+    {
+     "id": "NuUzgjN8Phk",
+     "url": "https://youtu.be/NuUzgjN8Phk",
+     "title": "650 Rupees BBQ Nation Unlimited Buffet Eating at Vijayawada🤩🥳🤝 #trending #unlimited #bbqnation",
+     "channel": "Tasty Kaburlu",
+     "published": "2026-09-02",
+     "duration": "PT1M27S",
+     "views": 10121049,
+     "likes": 268620,
+     "comments": 4996
+    },
+    {
+     "id": "WQquCADGtBU",
+     "url": "https://youtu.be/WQquCADGtBU",
+     "title": "Street BBQ Chicken Wings😍 #viral #trending #food #wings #streetfood",
+     "channel": "Mishkat Khan",
+     "published": "2026-03-01",
+     "duration": "PT57S",
+     "views": 5799755,
+     "likes": 81998,
+     "comments": 685
+    },
+    {
+     "id": "5fxd7Sv5W44",
+     "url": "https://youtu.be/5fxd7Sv5W44",
+     "title": "BBQ seafood boil?! 🍖 #seafoodboil #bbq #barbecue",
+     "channel": "Foodbeast",
+     "published": "2026-06-09",
+     "duration": "PT22S",
+     "views": 7273404,
+     "likes": 159971,
+     "comments": 1271
+    },
+    {
+     "id": "QiDwWQvl1l0",
+     "url": "https://youtu.be/QiDwWQvl1l0",
+     "title": "Hawaiian BBQ Shocked Me😳 #shorts",
+     "channel": "Cian",
+     "published": "2026-02-09",
+     "duration": "PT1M14S",
+     "views": 5553149,
+     "likes": 269168,
+     "comments": 2250
+    },
+    {
+     "id": "U9V42KIRlVw",
+     "url": "https://youtu.be/U9V42KIRlVw",
+     "title": "Viral “BURNT CHICKEN”🔥🍗",
+     "channel": "ShoPhoCho",
+     "published": "2026-05-16",
+     "duration": "PT1M3S",
+     "views": 4927849,
+     "likes": 139670,
+     "comments": 1873
+    }
+   ]
+  },
+  {
+   "query": "Bonchon review",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "kdM07dwCseo",
+     "url": "https://youtu.be/kdM07dwCseo",
+     "title": "치킨 5마리 시켰더니 고백(?) 받았습니다🤣 가성비 후라이드 치킨 먹방",
+     "channel": "tzuyang쯔양",
+     "published": "2025-12-19",
+     "duration": "PT19M47S",
+     "views": 5505225,
+     "likes": 80576,
+     "comments": 1235,
+     "top_comments": [
+      {
+       "text": "올 크리스피 레시피로 새로워진 치킨플러스!\n쯔양이 맛있게 먹은 크리스피 후라이드와 소이파파가 궁금하다면?\n\n배달의민족 치킨플러스 주문 바로가기: https://bit.ly/chickenplus_tzuyang\n- 12/15(월)-12/21(일) 배민 푸드페스타 전메뉴 5,000원 할인(배민1 해당)\n- 12/22(월)-12/28(일) 배민 전메뉴 3,000원 할인\n\n치킨플러스 자사앱\n- 매주 마지막주 목요일은 \"치플데이\" 전메뉴 5,000원 할인\n\n#치킨플러스 #치킨플러스리뉴얼 #크리스피후라이드 #",
+       "likes": 522
+      },
+      {
+       "text": "You cannot watch this without craving fried chicken it’s literally impossible….",
+       "likes": 1151
+      },
+      {
+       "text": "Tzuyang should really be the endorser of this fried chicken cafe.",
+       "likes": 663
+      },
+      {
+       "text": "Korean fried chicken is unparalleled,one of the best in the world.The crunchy sound raise your craving to the peak,making it hard to resist eating them,thanks for the upload,love from Singapore.",
+       "likes": 575
+      },
+      {
+       "text": "She eats a lot of different kind of food but still remembers five years ago, she's a food genius..",
+       "likes": 28
+      },
+      {
+       "text": "Eating that many oily food and not getting a single acne is just a superpower",
+       "likes": 83
+      }
+     ]
+    },
+    {
+     "id": "yorI_pBUHV0",
+     "url": "https://youtu.be/yorI_pBUHV0",
+     "title": "หมึกจัมโบ้ทอด หม้อไฟเกาหลี 🦑🍲 #BonchonTteokbokkiHotpot #BonchonThailand",
+     "channel": "JIMSURIYA V.2",
+     "published": "2026-03-26",
+     "duration": "PT1M5S",
+     "views": 1152445,
+     "likes": 36911,
+     "comments": 71,
+     "top_comments": [
+      {
+       "text": "คนที่ดูในยูทูป : 👁👄👁",
+       "likes": 197
+      },
+      {
+       "text": "มันถ่ายรูปอวดในคอมเม้นท์ได้ด้วยหรอ 55",
+       "likes": 412
+      },
+      {
+       "text": "สวยงามตามสไตล์อ่ะ😮😮😮",
+       "likes": 63
+      },
+      {
+       "text": "เห็นแล้วจุกแทน ❤❤❤😂❤❤❤",
+       "likes": 27
+      },
+      {
+       "text": "น่ากินเวอร์ ซอสฉ่ำสุด",
+       "likes": 2
+      },
+      {
+       "text": "น่ากินนน",
+       "likes": 7
+      }
+     ]
+    },
+    {
+     "id": "bAz6DktCaj4",
+     "url": "https://youtu.be/bAz6DktCaj4",
+     "title": "Eating at Fast Food Restaurants I've NEVER Heard of...",
+     "channel": "Brennen Taylor",
+     "published": "2026-01-23",
+     "duration": "PT33M56S",
+     "views": 716041,
+     "likes": 14791,
+     "comments": 965,
+     "top_comments": [
+      {
+       "text": "Farm videos this Wednesday!! @ThirteenRanch  SUBSCRIBE",
+       "likes": 133
+      },
+      {
+       "text": "I feel like I always put them on when I'm eating",
+       "likes": 562
+      },
+      {
+       "text": "You can tell those beers were hitting at that Mexican restaurant lol",
+       "likes": 164
+      },
+      {
+       "text": "Imagine being the human who wants more bathroom reviews of random restaurants... Puzzling",
+       "likes": 207
+      },
+      {
+       "text": "Don't lie, y'all were blazed as hell at the last spot.",
+       "likes": 96
+      },
+      {
+       "text": "Brennen buzzing in the last restraunt, dem eyes were reddddd😂😂",
+       "likes": 41
+      }
+     ]
+    },
+    {
+     "id": "fsRO2FbVzKc",
+     "url": "https://youtu.be/fsRO2FbVzKc",
+     "title": "Bonchon EAT7. 1 Craving, 7 Ways To Chikin!",
+     "channel": "Bonchon Chicken Philippines",
+     "published": "2026-09-10",
+     "duration": "PT36S",
+     "views": 2271465,
+     "likes": 1101,
+     "comments": 135
+    },
+    {
+     "id": "cl17Q7RpQGo",
+     "url": "https://youtu.be/cl17Q7RpQGo",
+     "title": "#bonchonpartner Chicken Sponsored Bonchon #BonchonMukbangMadness #BonchonObsessed #GametimeMukbang",
+     "channel": "James Kibs",
+     "published": "2026-03-28",
+     "duration": "PT1M1S",
+     "views": 541756,
+     "likes": 24363,
+     "comments": 331
+    },
+    {
+     "id": "xlcTCI80SY4",
+     "url": "https://youtu.be/xlcTCI80SY4",
+     "title": "ข้าวหมูสามชั้น 1/9/9 แพงไหมล่ะ ?!! #บอนชอนข้าวหน้าหมูสามชั้นทอดกรอบ#BonchonThailand",
+     "channel": "น็อตฮังกี้ รีวิวแบบไม่อวย",
+     "published": "2026-05-29",
+     "duration": "PT49S",
+     "views": 241858,
+     "likes": 5777,
+     "comments": 63
+    },
+    {
+     "id": "SA5sYv9P8CY",
+     "url": "https://youtu.be/SA5sYv9P8CY",
+     "title": "Tôi Thử Tất Cả Các Loại Gà Rán Của Bonchon Chicken với @maiquanghuyy",
+     "channel": "Longi",
+     "published": "2026-02-11",
+     "duration": "PT4M34S",
+     "views": 144370,
+     "likes": 2545,
+     "comments": 67
+    },
+    {
+     "id": "aFpU_yT1Alc",
+     "url": "https://youtu.be/aFpU_yT1Alc",
+     "title": "BONCHON has me in a Chokehold!!",
+     "channel": "Daym Drops",
+     "published": "2025-12-23",
+     "duration": "PT12M2S",
+     "views": 50565,
+     "likes": 2501,
+     "comments": 255
+    },
+    {
+     "id": "ae6_U7chsF0",
+     "url": "https://youtu.be/ae6_U7chsF0",
+     "title": "WTF Happened To Bonchon?!",
+     "channel": "KingSchratz",
+     "published": "2026-04-12",
+     "duration": "PT14M55S",
+     "views": 42599,
+     "likes": 1946,
+     "comments": 191
+    },
+    {
+     "id": "oKbplbdt9L8",
+     "url": "https://youtu.be/oKbplbdt9L8",
+     "title": "Eating Bonchon $1 korean fried chicken #koreanfriedchicken #chicken #shorts",
+     "channel": "Lynee' Monae",
+     "published": "2026-01-07",
+     "duration": "PT1M29S",
+     "views": 55921,
+     "likes": 6130,
+     "comments": 135
+    }
+   ]
+  },
+  {
+   "query": "Pelicana chicken review",
+   "since": "2025-12-02",
+   "videos": [
+    {
+     "id": "LRR9gesrvhI",
+     "url": "https://youtu.be/LRR9gesrvhI",
+     "title": "Trying what people say is the best Korean fried chicken in LA with @Pepsi ​⁠ #pepsipartner",
+     "channel": "Jack's Dining Room ",
+     "published": "2026-05-20",
+     "duration": "PT1M37S",
+     "views": 1461547,
+     "likes": 88096,
+     "comments": 861,
+     "top_comments": [
+      {
+       "text": "It’s chimmelier Korean fried chicken since he didn’t pin",
+       "likes": 3487
+      },
+      {
+       "text": "How ab u tag the restaurant or give us the name",
+       "likes": 4775
+      },
+      {
+       "text": "Sad that the restaurant name isn't given. But looks like it's Chimmelier Korean Fried Chicken \n2500 W 8th St, Los Angeles, CA 90057",
+       "likes": 1646
+      },
+      {
+       "text": "bro got a personal wiper 😂",
+       "likes": 1430
+      },
+      {
+       "text": "Nobody gonna mention his boy wiping his face",
+       "likes": 142
+      },
+      {
+       "text": "“Teamed up with Pepsi“ to support local restaurants yet doesn’t even tell you the name of this place or where it’s located. Top notch partnership right there👌🏼",
+       "likes": 30
+      }
+     ]
+    },
+    {
+     "id": "M4TIV2j26e0",
+     "url": "https://youtu.be/M4TIV2j26e0",
+     "title": "페리카나 신상 치폴릭? 60계 참지마라? 제대로 먹어봤는데 ㄷㄷ",
+     "channel": "흑백리뷰",
+     "published": "2026-07-04",
+     "duration": "PT2M31S",
+     "views": 253731,
+     "likes": 2087,
+     "comments": 162,
+     "top_comments": [
+      {
+       "text": "치킨 프차 중에 60계가 닭크기 제일 작음 ㅋㅋ 그러면서 돈은 비싸게 받아먹으니까 유튜버들 바이럴 끝나자마자 소리소문없이 잊혀지지",
+       "likes": 279
+      },
+      {
+       "text": "양념인데 소스 아끼는 집은 다음에 절대 안시킴 ㅋㅋㅋ 그정도 양념이면 걍 후라이드 시키지",
+       "likes": 183
+      },
+      {
+       "text": "60계 26500....? 망해가는 이유",
+       "likes": 708
+      },
+      {
+       "text": "프렌차이즈가 맛이 일정하지 않다니 😂😂😂",
+       "likes": 58
+      },
+      {
+       "text": "두군데에서 먹어봤는데 \n튀김 상태부터 양념까지 야예 맛이 다르더라\n한곳은 양념도 맛있고 치킨도 빠삭하고 인생치킨이다 싶었는데 거기 쉬어서 다른곳 시키니 같은 치킨이라곤 믿을 수 없었음",
+       "likes": 39
+      },
+      {
+       "text": "요새 나온 신제품들 다 양념 최소한으로 묻혀 나오는거 진짜 극혐",
+       "likes": 16
+      }
+     ]
+    },
+    {
+     "id": "puwt4PQDlwM",
+     "url": "https://youtu.be/puwt4PQDlwM",
+     "title": "양념치킨의 근본이었던 페리카나 치킨",
+     "channel": "썸머84",
+     "published": "2026-06-07",
+     "duration": "PT18S",
+     "views": 125297,
+     "likes": 443,
+     "comments": 33,
+     "top_comments": [
+      {
+       "text": "요즘 치킨들은 튀김옷이 너무 두껍고 자극적이라, 가끔은 그 부드럽고 달달한 페리카나 특유의 양념 맛이 미치도록 그리워집니다. 😂\n\n여러분은 어떤 스타일의 양념치킨을 더 선호하시나요?",
+       "likes": 7
+      },
+      {
+       "text": "어릴때 양념치킨 맛보고 눈돌아감 \n이런 미친맛이 있나?? ㄷㄷ 하믄서 ㅋㅋ",
+       "likes": 13
+      },
+      {
+       "text": "옛날 양념이 더 마늘이랑 야채가 더많이넣어주고 진한맛이였는데\n그립다",
+       "likes": 3
+      },
+      {
+       "text": "페리카나는 지금도 넘지 못하는 양념치킨 goat인게, 요즘 양념들 보면 달기만 하거나 너무 맵기만함 적당히 마늘 감칠맛에 치밥해먹기 좋은 짠맛이 딱 근본다운 맛집인듯 원래 처갓집을 더 좋아했는데 끈적함이 심해져서 갈아탐 ㅋㅋ",
+       "likes": 2
+      },
+      {
+       "text": "진짜 페리카나 양념이 인생이다..",
+       "likes": 1
+      },
+      {
+       "text": "우리동네는 멕시칸이었다.아직 시키면 사라다준다.",
+       "likes": 12
+      }
+     ]
+    },
+    {
+     "id": "TjBpgjE4Ito",
+     "url": "https://youtu.be/TjBpgjE4Ito",
+     "title": "Korean Fried Chicken Pelicana Chicken 5999 De Zavala Rd, San Antonio, TX 78249 #sanantoniofood",
+     "channel": "Cherise SA Texas Food Guide",
+     "published": "2026-04-21",
+     "duration": "PT26S",
+     "views": 15295,
+     "likes": 590,
+     "comments": 10
+    },
+    {
+     "id": "vuVtxUFuqDQ",
+     "url": "https://youtu.be/vuVtxUFuqDQ",
+     "title": "Investigating a restaurant with 15k five star reviews ⭐️ #shorts #foodreview",
+     "channel": "Joe's Secret Menu",
+     "published": "2026-11-24",
+     "duration": "PT49S",
+     "views": 7083,
+     "likes": 240,
+     "comments": 4
+    },
+    {
+     "id": "l5ZIORN4hMY",
+     "url": "https://youtu.be/l5ZIORN4hMY",
+     "title": "페리카나vs처갓집  양념치킨의 근본 비교영상",
+     "channel": "치킨스쿨",
+     "published": "2026-04-04",
+     "duration": "PT9M14S",
+     "views": 6157,
+     "likes": 32,
+     "comments": 9
+    },
+    {
+     "id": "vOUfBg3e8O8",
+     "url": "https://youtu.be/vOUfBg3e8O8",
+     "title": "FOOD REVIEW: Pelicana irvine and joycakess",
+     "channel": "Dylan Khang",
+     "published": "2026-10-25",
+     "duration": "PT40S",
+     "views": 2493,
+     "likes": 33,
+     "comments": 1
+    },
+    {
+     "id": "jlUzhNq-wfU",
+     "url": "https://youtu.be/jlUzhNq-wfU",
+     "title": "Halal Korean Fried Chicken in Atlanta | Pelicana Midtown",
+     "channel": "Aiesha Myricks",
+     "published": "2026-10-17",
+     "duration": "PT51S",
+     "views": 1581,
+     "likes": 32,
+     "comments": 1
+    },
+    {
+     "id": "hpGC2NFxyxI",
+     "url": "https://youtu.be/hpGC2NFxyxI",
+     "title": "PERFECT CHICKEN IN ATL ? LETS FIND OUT #GEORGIA #MUKBANG #KOREAN",
+     "channel": "FRIEDCHICKKIM",
+     "published": "2026-01-29",
+     "duration": "PT2M55S",
+     "views": 1123,
+     "likes": 56,
+     "comments": 1
+    },
+    {
+     "id": "hr_ztM0kIUQ",
+     "url": "https://youtu.be/hr_ztM0kIUQ",
+     "title": "Pelicana - Bayside Queens NYC - Korean Fried Chicken Spicy Wings #foodreview #food #foodie",
+     "channel": "Minute Review Show",
+     "published": "2025-12-13",
+     "duration": "PT1M36S",
+     "views": 1335,
+     "likes": 29,
+     "comments": 0
+    }
+   ]
+  }
+ ]
+}
